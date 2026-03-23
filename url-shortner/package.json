@@ -1,0 +1,17 @@
+{
+  "name": "urls-shortner",
+  "version": "0.1.0",
+  "description": "Simple URL shortener using AWS Lambda and DynamoDB",
+  "main": "index.js",
+  "scripts": {
+    "test": "node -e 'console.log(\"No tests defined\")'",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.350.0",
+    "@aws-sdk/lib-dynamodb": "^3.350.0",
+    "uuid": "^9.0.1"
+  },
+  "author": "",
+  "license": "MIT"
+}
